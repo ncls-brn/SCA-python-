@@ -1,4 +1,4 @@
-pytest
-requests
-packaging
-jinja2
+django==4.2.1
+python==3.11.4
+flask==3.1.0
+python-dotenv

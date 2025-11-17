@@ -1,4 +1,7 @@
 from __future__ import annotations
+from dotenv import load_dotenv
+load_dotenv()
+
 
 import argparse
 import sys
@@ -7,7 +10,7 @@ from pathlib import Path
 from .parser import parse_requirements, RequirementsParseError
 from .analyzer import build_project_report
 from .report_json import generate_json_report
-from .report_html import generate_html_report   # nouveau
+from .report_html import generate_html_report
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -26,7 +29,7 @@ def main(argv: list[str] | None = None) -> int:
         help="Chemin du rapport JSON généré",
     )
     parser.add_argument(
-        "--html-output",                     # nouveau
+        "--html-output",
         default="sca_report.html",
         help="Chemin du rapport HTML généré",
     )
@@ -52,7 +55,7 @@ def main(argv: list[str] | None = None) -> int:
     project_report = build_project_report(packages)
 
     generate_json_report(project_report, args.json_output)
-    generate_html_report(project_report, args.html_output)   # nouveau
+    generate_html_report(project_report, args.html_output)
 
     print(f"[INFO] Packages analysés  {len(project_report.package_reports)}")
     print(f"[INFO] Vulnérabilités totales  {project_report.total_vulnerabilities}")
@@ -70,3 +73,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <title>Rapport SCA</title>
+    <style>
+      body { font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif; margin: 2rem; }
+      h1, h2 { margin-bottom: 0.5rem; }
+      table { border-collapse: collapse; width: 100%; margin-bottom: 2rem; }
+      th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; font-size: 0.9rem; }
+      th { background-color: #f5f5f5; text-align: left; }
+      .severity-CRITICAL { color: #b30000; font-weight: bold; }
+      .severity-HIGH { color: #e67e22; font-weight: bold; }
+      .severity-MEDIUM { color: #f1c40f; }
+      .severity-LOW { color: #2ecc71; }
+    </style>
+  </head>
+  <body>
+    <h1>Rapport d'analyse SCA</h1>
+
+    <section>
+      <h2>Vue globale</h2>
+      <ul>
+        <li>Packages analysés  3</li>
+        <li>Vulnérabilités totales  19</li>
+        <li>Score CVSS maximal  9.8</li>
+        <li>Niveau de risque maximal  CRITICAL</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Détail par package</h2>
+
+      
+        <h3>django  4.2.1</h3>
+        
+          <p>
+            Score CVSS max  9.8  
+            Niveau de risque  
+            <span class="severity-CRITICAL">CRITICAL</span>
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>CVE</th>
+                <th>Score CVSS</th>
+                <th>Sévérité</th>
+                <th>Description</th>
+                <th>Références</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td>CVE-2023-31047</td>
+                  <td>9.8</td>
+                  <td class="severity-CRITICAL">CRITICAL</td>
+                  <td>In Django 3.2 before 3.2.19, 4.x before 4.1.9, and 4.2 before 4.2.1, it was possible to bypass validation when using one form field to upload multiple files. This multiple upload has never been supported by forms.FileField or forms.ImageField (only the last uploaded file was validated). However, Django's "Uploading multiple files" documentation suggested otherwise.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/4.2/releases/security/">https://docs.djangoproject.com/en/4.2/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/A45VKTUVQ2BN6D5ZLZGCM774R6QGFOHW/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/A45VKTUVQ2BN6D5ZLZGCM774R6QGFOHW/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DNEHD6N435OE2XUFGDAAVAXSYWLCUBFD/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DNEHD6N435OE2XUFGDAAVAXSYWLCUBFD/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20230609-0008/">https://security.netapp.com/advisory/ntap-20230609-0008/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2023/may/03/security-releases/">https://www.djangoproject.com/weblog/2023/may/03/security-releases/</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/4.2/releases/security/">https://docs.djangoproject.com/en/4.2/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/A45VKTUVQ2BN6D5ZLZGCM774R6QGFOHW/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/A45VKTUVQ2BN6D5ZLZGCM774R6QGFOHW/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DNEHD6N435OE2XUFGDAAVAXSYWLCUBFD/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DNEHD6N435OE2XUFGDAAVAXSYWLCUBFD/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20230609-0008/">https://security.netapp.com/advisory/ntap-20230609-0008/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2023/may/03/security-releases/">https://www.djangoproject.com/weblog/2023/may/03/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-24680</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 3.2 before 3.2.24, 4.2 before 4.2.10, and Django 5.0 before 5.0.2. The intcomma template filter was subject to a potential denial-of-service attack when used with very long strings.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/5.0/releases/security/">https://docs.djangoproject.com/en/5.0/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/feb/06/security-releases/">https://www.djangoproject.com/weblog/2024/feb/06/security-releases/</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/5.0/releases/security/">https://docs.djangoproject.com/en/5.0/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/">https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/">https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/feb/06/security-releases/">https://www.djangoproject.com/weblog/2024/feb/06/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-27351</td>
+                  <td>5.3</td>
+                  <td class="severity-MEDIUM">MEDIUM</td>
+                  <td>In Django 3.2 before 3.2.25, 4.2 before 4.2.11, and 5.0 before 5.0.3, the django.utils.text.Truncator.words() method (with html=True) and the truncatewords_html template filter are subject to a potential regular expression denial-of-service attack via a crafted string. NOTE: this issue exists because of an incomplete fix for CVE-2019-14232 and CVE-2023-43665.</td>
+                  <td>
+                    
+                      <div><a href="http://www.openwall.com/lists/oss-security/2024/03/04/1">http://www.openwall.com/lists/oss-security/2024/03/04/1</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/5.0/releases/security/">https://docs.djangoproject.com/en/5.0/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/mar/04/security-releases/">https://www.djangoproject.com/weblog/2024/mar/04/security-releases/</a></div>
+                    
+                      <div><a href="http://www.openwall.com/lists/oss-security/2024/03/04/1">http://www.openwall.com/lists/oss-security/2024/03/04/1</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/5.0/releases/security/">https://docs.djangoproject.com/en/5.0/releases/security/</a></div>
+                    
+                      <div><a href="https://github.com/django/django/commit/072963e4c4d0b3a7a8c5412bc0c7d27d1a9c3521">https://github.com/django/django/commit/072963e4c4d0b3a7a8c5412bc0c7d27d1a9c3521</a></div>
+                    
+                      <div><a href="https://github.com/django/django/commit/3394fc6132436eca89e997083bae9985fb7e761e">https://github.com/django/django/commit/3394fc6132436eca89e997083bae9985fb7e761e</a></div>
+                    
+                      <div><a href="https://github.com/django/django/commit/3c9a2771cc80821e041b16eb36c1c37af5349d4a">https://github.com/django/django/commit/3c9a2771cc80821e041b16eb36c1c37af5349d4a</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/">https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/D2JIRXEDP4ZET5KFMAPPYSK663Q52NEX/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/">https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/SN2PLJGYSAAG5KUVIUFJYKD3BLQ4OSN6/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/">https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/ZQJOMNRMVPCN5WMIZ7YSX5LQ7IR2NY4D/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/mar/04/security-releases/">https://www.djangoproject.com/weblog/2024/mar/04/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-38875</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 4.2 before 4.2.14 and 5.0 before 5.0.7. urlize and urlizetrunc were subject to a potential denial of service attack via certain inputs with a very large number of brackets.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240808-0005/">https://security.netapp.com/advisory/ntap-20240808-0005/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-39329</td>
+                  <td>5.3</td>
+                  <td class="severity-MEDIUM">MEDIUM</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.7 and 4.2 before 4.2.14. The django.contrib.auth.backends.ModelBackend.authenticate() method allows remote attackers to enumerate users via a timing attack involving login requests for users with an unusable password.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240808-0005/">https://security.netapp.com/advisory/ntap-20240808-0005/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-39330</td>
+                  <td>4.3</td>
+                  <td class="severity-MEDIUM">MEDIUM</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.7 and 4.2 before 4.2.14. Derived classes of the django.core.files.storage.Storage base class, when they override generate_filename() without replicating the file-path validations from the parent class, potentially allow directory traversal via certain inputs during a save() call. (Built-in Storage sub-classes are unaffected.)</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240808-0005/">https://security.netapp.com/advisory/ntap-20240808-0005/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-39614</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.7 and 4.2 before 4.2.14. get_supported_language_variant() was subject to a potential denial-of-service attack when used with very long strings containing specific characters.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240808-0005/">https://security.netapp.com/advisory/ntap-20240808-0005/</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/jul/09/security-releases/">https://www.djangoproject.com/weblog/2024/jul/09/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-41989</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.8 and 4.2 before 4.2.15. The floatformat template filter is subject to significant memory consumption when given a string representation of a number in scientific notation with a large exponent.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/aug/06/security-releases/">https://www.djangoproject.com/weblog/2024/aug/06/security-releases/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240905-0007/">https://security.netapp.com/advisory/ntap-20240905-0007/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-41990</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.8 and 4.2 before 4.2.15. The urlize() and urlizetrunc() template filters are subject to a potential denial-of-service attack via very large inputs with a specific sequence of characters.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/aug/06/security-releases/">https://www.djangoproject.com/weblog/2024/aug/06/security-releases/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240905-0007/">https://security.netapp.com/advisory/ntap-20240905-0007/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-41991</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.8 and 4.2 before 4.2.15. The urlize and urlizetrunc template filters, and the AdminURLFieldWidget widget, are subject to a potential denial-of-service attack via certain inputs with a very large number of Unicode characters.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/aug/06/security-releases/">https://www.djangoproject.com/weblog/2024/aug/06/security-releases/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240905-0007/">https://security.netapp.com/advisory/ntap-20240905-0007/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-42005</td>
+                  <td>7.3</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.0 before 5.0.8 and 4.2 before 4.2.15. QuerySet.values() and values_list() methods on models with a JSONField are subject to SQL injection in column aliases via a crafted JSON object key as a passed *arg.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/aug/06/security-releases/">https://www.djangoproject.com/weblog/2024/aug/06/security-releases/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20240905-0007/">https://security.netapp.com/advisory/ntap-20240905-0007/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-45230</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.1 before 5.1.1, 5.0 before 5.0.9, and 4.2 before 4.2.16. The urlize() and urlizetrunc() template filters are subject to a potential denial-of-service attack via very large inputs with a specific sequence of characters.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/forum/#%21forum/django-announce">https://groups.google.com/forum/#%21forum/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2024/sep/03/security-releases/">https://www.djangoproject.com/weblog/2024/sep/03/security-releases/</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-53907</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Django 5.1 before 5.1.4, 5.0 before 5.0.10, and 4.2 before 4.2.17. The strip_tags() method and striptags template filter are subject to a potential denial-of-service attack via certain inputs containing large sequences of nested incomplete HTML entities.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/g/django-announce">https://groups.google.com/g/django-announce</a></div>
+                    
+                      <div><a href="https://www.openwall.com/lists/oss-security/2024/12/04/3">https://www.openwall.com/lists/oss-security/2024/12/04/3</a></div>
+                    
+                      <div><a href="https://lists.debian.org/debian-lts-announce/2024/12/msg00028.html">https://lists.debian.org/debian-lts-announce/2024/12/msg00028.html</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-53908</td>
+                  <td>9.8</td>
+                  <td class="severity-CRITICAL">CRITICAL</td>
+                  <td>An issue was discovered in Django 5.1 before 5.1.4, 5.0 before 5.0.10, and 4.2 before 4.2.17. Direct usage of the django.db.models.fields.json.HasKey lookup, when an Oracle database is used, is subject to SQL injection if untrusted data is used as an lhs value. (Applications that use the jsonfield.has_key lookup via __ are unaffected.)</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/g/django-announce">https://groups.google.com/g/django-announce</a></div>
+                    
+                      <div><a href="https://www.openwall.com/lists/oss-security/2024/12/04/3">https://www.openwall.com/lists/oss-security/2024/12/04/3</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2024-56374</td>
+                  <td>5.8</td>
+                  <td class="severity-MEDIUM">MEDIUM</td>
+                  <td>An issue was discovered in Django 5.1 before 5.1.5, 5.0 before 5.0.11, and 4.2 before 4.2.18. Lack of upper-bound limit enforcement in strings passed when performing IPv6 validation could lead to a potential denial-of-service attack. The undocumented and private functions clean_ipv6_address and is_valid_ipv6_address are vulnerable, as is the django.forms.GenericIPAddressField form field. (The django.db.models.GenericIPAddressField model field is not affected.)</td>
+                  <td>
+                    
+                      <div><a href="https://docs.djangoproject.com/en/dev/releases/security/">https://docs.djangoproject.com/en/dev/releases/security/</a></div>
+                    
+                      <div><a href="https://groups.google.com/g/django-announce">https://groups.google.com/g/django-announce</a></div>
+                    
+                      <div><a href="https://www.djangoproject.com/weblog/2025/jan/14/security-releases/">https://www.djangoproject.com/weblog/2025/jan/14/security-releases/</a></div>
+                    
+                      <div><a href="http://www.openwall.com/lists/oss-security/2025/01/14/2">http://www.openwall.com/lists/oss-security/2025/01/14/2</a></div>
+                    
+                      <div><a href="https://lists.debian.org/debian-lts-announce/2025/01/msg00024.html">https://lists.debian.org/debian-lts-announce/2025/01/msg00024.html</a></div>
+                    
+                  </td>
+                </tr>
+              
+            </tbody>
+          </table>
+        
+      
+        <h3>python  3.11.4</h3>
+        
+          <p>
+            Score CVSS max  7.5  
+            Niveau de risque  
+            <span class="severity-HIGH">HIGH</span>
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>CVE</th>
+                <th>Score CVSS</th>
+                <th>Sévérité</th>
+                <th>Description</th>
+                <th>Références</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td>CVE-2023-24329</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue in the urllib.parse component of Python before 3.11.4 allows attackers to bypass blocklisting methods by supplying a URL that starts with blank characters.</td>
+                  <td>
+                    
+                      <div><a href="https://github.com/python/cpython/issues/102153">https://github.com/python/cpython/issues/102153</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/99421">https://github.com/python/cpython/pull/99421</a></div>
+                    
+                      <div><a href="https://lists.debian.org/debian-lts-announce/2023/09/msg00022.html">https://lists.debian.org/debian-lts-announce/2023/09/msg00022.html</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/6PEVICI7YNGGMSL3UCMWGE66QFLATH72/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/6PEVICI7YNGGMSL3UCMWGE66QFLATH72/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DSL6NSOAXWBJJ67XPLSSC74MNKZF3BBO/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DSL6NSOAXWBJJ67XPLSSC74MNKZF3BBO/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/EM2XLZSTXG44TMFXF4E6VTGKR2MQCW3G/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/EM2XLZSTXG44TMFXF4E6VTGKR2MQCW3G/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/F2NY75GFDZ5T6YPN44D3VMFT5SUVTOTG/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/F2NY75GFDZ5T6YPN44D3VMFT5SUVTOTG/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/GR5US3BYILYJ4SKBV6YBNPRUBAL5P2CN/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/GR5US3BYILYJ4SKBV6YBNPRUBAL5P2CN/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/H23OSKC6UG6IWOQAUPW74YUHWRWVXJP7/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/H23OSKC6UG6IWOQAUPW74YUHWRWVXJP7/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JZTLGV2HYFF4AMYJL25VDIGAIHCU7UPA/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JZTLGV2HYFF4AMYJL25VDIGAIHCU7UPA/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/LWC4WGXER5P6Q75RFGL7QUTPP3N5JR7T/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/LWC4WGXER5P6Q75RFGL7QUTPP3N5JR7T/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/MZEHSXSCMA4WWQKXT6QV7AAR6SWNZ2VP/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/MZEHSXSCMA4WWQKXT6QV7AAR6SWNZ2VP/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/O5SP4RT3RRS434ZS2HQKQJ3VZW7YPKYR/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/O5SP4RT3RRS434ZS2HQKQJ3VZW7YPKYR/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/OHHJHJRLEF3TDT2K3676CAUVRDD4CCMR/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/OHHJHJRLEF3TDT2K3676CAUVRDD4CCMR/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PEUN6T22UJFXR7J5F6UUHCXXPKJ2DVHI/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PEUN6T22UJFXR7J5F6UUHCXXPKJ2DVHI/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PURM5CFDABEWAIWZFD2MQ7ZJGCPYSQ44/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PURM5CFDABEWAIWZFD2MQ7ZJGCPYSQ44/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/Q3J5N24ECS4B6MJDRO6UAYU6GPLYBDCL/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/Q3J5N24ECS4B6MJDRO6UAYU6GPLYBDCL/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QRQHN7RWJQJHYP6E5EKESOYP5VDSHZG4/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QRQHN7RWJQJHYP6E5EKESOYP5VDSHZG4/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RA2MBEEES6L46OD64OBSVUUMGKNGMOWW/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RA2MBEEES6L46OD64OBSVUUMGKNGMOWW/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/T4IDB5OAR5Y4UK3HLMZBW4WEL2B7YFMJ/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/T4IDB5OAR5Y4UK3HLMZBW4WEL2B7YFMJ/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/TZH26JGNZ5XYPZ5SAU3NKSBSPRE5OHTG/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/TZH26JGNZ5XYPZ5SAU3NKSBSPRE5OHTG/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/U2MZOJYGFCB5PPT6AKMAU72N7QOYWLBP/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/U2MZOJYGFCB5PPT6AKMAU72N7QOYWLBP/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/UONZWLB4QVLQIY5CPDLEUEKH6WX4VQMC/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/UONZWLB4QVLQIY5CPDLEUEKH6WX4VQMC/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WTOAUJNDWZDRWVSXJ354AYZYKRMT56HU/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WTOAUJNDWZDRWVSXJ354AYZYKRMT56HU/</a></div>
+                    
+                      <div><a href="https://pointernull.com/security/python-url-parse-problem.html">https://pointernull.com/security/python-url-parse-problem.html</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20230324-0004/">https://security.netapp.com/advisory/ntap-20230324-0004/</a></div>
+                    
+                      <div><a href="https://www.kb.cert.org/vuls/id/127587">https://www.kb.cert.org/vuls/id/127587</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/issues/102153">https://github.com/python/cpython/issues/102153</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/99421">https://github.com/python/cpython/pull/99421</a></div>
+                    
+                      <div><a href="https://lists.debian.org/debian-lts-announce/2023/09/msg00022.html">https://lists.debian.org/debian-lts-announce/2023/09/msg00022.html</a></div>
+                    
+                      <div><a href="https://lists.debian.org/debian-lts-announce/2024/11/msg00005.html">https://lists.debian.org/debian-lts-announce/2024/11/msg00005.html</a></div>
+                    
+                      <div><a href="https://lists.debian.org/debian-lts-announce/2024/12/msg00000.html">https://lists.debian.org/debian-lts-announce/2024/12/msg00000.html</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/6PEVICI7YNGGMSL3UCMWGE66QFLATH72/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/6PEVICI7YNGGMSL3UCMWGE66QFLATH72/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DSL6NSOAXWBJJ67XPLSSC74MNKZF3BBO/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/DSL6NSOAXWBJJ67XPLSSC74MNKZF3BBO/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/EM2XLZSTXG44TMFXF4E6VTGKR2MQCW3G/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/EM2XLZSTXG44TMFXF4E6VTGKR2MQCW3G/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/F2NY75GFDZ5T6YPN44D3VMFT5SUVTOTG/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/F2NY75GFDZ5T6YPN44D3VMFT5SUVTOTG/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/GR5US3BYILYJ4SKBV6YBNPRUBAL5P2CN/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/GR5US3BYILYJ4SKBV6YBNPRUBAL5P2CN/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/H23OSKC6UG6IWOQAUPW74YUHWRWVXJP7/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/H23OSKC6UG6IWOQAUPW74YUHWRWVXJP7/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JZTLGV2HYFF4AMYJL25VDIGAIHCU7UPA/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/JZTLGV2HYFF4AMYJL25VDIGAIHCU7UPA/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/LWC4WGXER5P6Q75RFGL7QUTPP3N5JR7T/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/LWC4WGXER5P6Q75RFGL7QUTPP3N5JR7T/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/MZEHSXSCMA4WWQKXT6QV7AAR6SWNZ2VP/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/MZEHSXSCMA4WWQKXT6QV7AAR6SWNZ2VP/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/O5SP4RT3RRS434ZS2HQKQJ3VZW7YPKYR/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/O5SP4RT3RRS434ZS2HQKQJ3VZW7YPKYR/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/OHHJHJRLEF3TDT2K3676CAUVRDD4CCMR/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/OHHJHJRLEF3TDT2K3676CAUVRDD4CCMR/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PEUN6T22UJFXR7J5F6UUHCXXPKJ2DVHI/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PEUN6T22UJFXR7J5F6UUHCXXPKJ2DVHI/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PURM5CFDABEWAIWZFD2MQ7ZJGCPYSQ44/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/PURM5CFDABEWAIWZFD2MQ7ZJGCPYSQ44/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/Q3J5N24ECS4B6MJDRO6UAYU6GPLYBDCL/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/Q3J5N24ECS4B6MJDRO6UAYU6GPLYBDCL/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QRQHN7RWJQJHYP6E5EKESOYP5VDSHZG4/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/QRQHN7RWJQJHYP6E5EKESOYP5VDSHZG4/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RA2MBEEES6L46OD64OBSVUUMGKNGMOWW/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RA2MBEEES6L46OD64OBSVUUMGKNGMOWW/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/T4IDB5OAR5Y4UK3HLMZBW4WEL2B7YFMJ/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/T4IDB5OAR5Y4UK3HLMZBW4WEL2B7YFMJ/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/TZH26JGNZ5XYPZ5SAU3NKSBSPRE5OHTG/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/TZH26JGNZ5XYPZ5SAU3NKSBSPRE5OHTG/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/U2MZOJYGFCB5PPT6AKMAU72N7QOYWLBP/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/U2MZOJYGFCB5PPT6AKMAU72N7QOYWLBP/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/UONZWLB4QVLQIY5CPDLEUEKH6WX4VQMC/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/UONZWLB4QVLQIY5CPDLEUEKH6WX4VQMC/</a></div>
+                    
+                      <div><a href="https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WTOAUJNDWZDRWVSXJ354AYZYKRMT56HU/">https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WTOAUJNDWZDRWVSXJ354AYZYKRMT56HU/</a></div>
+                    
+                      <div><a href="https://pointernull.com/security/python-url-parse-problem.html">https://pointernull.com/security/python-url-parse-problem.html</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20230324-0004/">https://security.netapp.com/advisory/ntap-20230324-0004/</a></div>
+                    
+                      <div><a href="https://www.kb.cert.org/vuls/id/127587">https://www.kb.cert.org/vuls/id/127587</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2023-36632</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>The legacy email.utils.parseaddr function in Python through 3.11.4 allows attackers to trigger "RecursionError: maximum recursion depth exceeded while calling a Python object" via a crafted argument. This argument is plausibly an untrusted value from an application's input data that was supposed to contain a name and an e-mail address. NOTE: email.utils.parseaddr is categorized as a Legacy API in the documentation of the Python email package. Applications should instead use the email.parser.BytesParser or email.parser.Parser class. NOTE: the vendor's perspective is that this is neither a vulnerability nor a bug. The email package is intended to have size limits and to throw an exception when limits are exceeded; they were exceeded by the example demonstration code.</td>
+                  <td>
+                    
+                      <div><a href="https://docs.python.org/3/library/email.html">https://docs.python.org/3/library/email.html</a></div>
+                    
+                      <div><a href="https://docs.python.org/3/library/email.utils.html">https://docs.python.org/3/library/email.utils.html</a></div>
+                    
+                      <div><a href="https://github.com/Daybreak2019/PoC_python3.9_Vul/blob/main/RecursionError-email.utils.parseaddr.py">https://github.com/Daybreak2019/PoC_python3.9_Vul/blob/main/RecursionError-email.utils.parseaddr.py</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/issues/103800">https://github.com/python/cpython/issues/103800</a></div>
+                    
+                      <div><a href="https://docs.python.org/3/library/email.html">https://docs.python.org/3/library/email.html</a></div>
+                    
+                      <div><a href="https://docs.python.org/3/library/email.utils.html">https://docs.python.org/3/library/email.utils.html</a></div>
+                    
+                      <div><a href="https://github.com/Daybreak2019/PoC_python3.9_Vul/blob/main/RecursionError-email.utils.parseaddr.py">https://github.com/Daybreak2019/PoC_python3.9_Vul/blob/main/RecursionError-email.utils.parseaddr.py</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/issues/103800">https://github.com/python/cpython/issues/103800</a></div>
+                    
+                  </td>
+                </tr>
+              
+                <tr>
+                  <td>CVE-2023-41105</td>
+                  <td>7.5</td>
+                  <td class="severity-HIGH">HIGH</td>
+                  <td>An issue was discovered in Python 3.11 through 3.11.4. If a path containing '\0' bytes is passed to os.path.normpath(), the path will be truncated unexpectedly at the first '\0' byte. There are plausible cases in which an application would have rejected a filename for security reasons in Python 3.10.x or earlier, but that filename is no longer rejected in Python 3.11.x.</td>
+                  <td>
+                    
+                      <div><a href="https://github.com/python/cpython/issues/106242">https://github.com/python/cpython/issues/106242</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/107981">https://github.com/python/cpython/pull/107981</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/107982">https://github.com/python/cpython/pull/107982</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/107983">https://github.com/python/cpython/pull/107983</a></div>
+                    
+                      <div><a href="https://mail.python.org/archives/list/security-announce%40python.org/thread/D6CDW3ZZC5D444YGL3VQUY6D4ECMCQLD/">https://mail.python.org/archives/list/security-announce%40python.org/thread/D6CDW3ZZC5D444YGL3VQUY6D4ECMCQLD/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20231006-0015/">https://security.netapp.com/advisory/ntap-20231006-0015/</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/issues/106242">https://github.com/python/cpython/issues/106242</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/107981">https://github.com/python/cpython/pull/107981</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/107982">https://github.com/python/cpython/pull/107982</a></div>
+                    
+                      <div><a href="https://github.com/python/cpython/pull/107983">https://github.com/python/cpython/pull/107983</a></div>
+                    
+                      <div><a href="https://mail.python.org/archives/list/security-announce%40python.org/thread/D6CDW3ZZC5D444YGL3VQUY6D4ECMCQLD/">https://mail.python.org/archives/list/security-announce%40python.org/thread/D6CDW3ZZC5D444YGL3VQUY6D4ECMCQLD/</a></div>
+                    
+                      <div><a href="https://security.netapp.com/advisory/ntap-20231006-0015/">https://security.netapp.com/advisory/ntap-20231006-0015/</a></div>
+                    
+                  </td>
+                </tr>
+              
+            </tbody>
+          </table>
+        
+      
+        <h3>flask  3.1.0</h3>
+        
+          <p>
+            Score CVSS max  None  
+            Niveau de risque  
+            <span class="severity-UNKNOWN">UNKNOWN</span>
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>CVE</th>
+                <th>Score CVSS</th>
+                <th>Sévérité</th>
+                <th>Description</th>
+                <th>Références</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td>CVE-2025-47278</td>
+                  <td>N/A</td>
+                  <td class="severity-None">None</td>
+                  <td>Flask is a web server gateway interface (WSGI) web application framework. In Flask 3.1.0, the way fallback key configuration was handled resulted in the last fallback key being used for signing, rather than the current signing key. Signing is provided by the `itsdangerous` library. A list of keys can be passed, and it expects the last (top) key in the list to be the most recent key, and uses that for signing. Flask was incorrectly constructing that list in reverse, passing the signing key first. Sites that have opted-in to use key rotation by setting `SECRET_KEY_FALLBACKS` care likely to unexpectedly be signing their sessions with stale keys, and their transition to fresher keys will be impeded. Sessions are still signed, so this would not cause any sort of data integrity loss. Version 3.1.1 contains a patch for the issue.</td>
+                  <td>
+                    
+                      <div><a href="https://github.com/pallets/flask/commit/73d6504063bfa00666a92b07a28aaf906c532f09">https://github.com/pallets/flask/commit/73d6504063bfa00666a92b07a28aaf906c532f09</a></div>
+                    
+                      <div><a href="https://github.com/pallets/flask/releases/tag/3.1.1">https://github.com/pallets/flask/releases/tag/3.1.1</a></div>
+                    
+                      <div><a href="https://github.com/pallets/flask/security/advisories/GHSA-4grg-w6v8-c28g">https://github.com/pallets/flask/security/advisories/GHSA-4grg-w6v8-c28g</a></div>
+                    
+                  </td>
+                </tr>
+              
+            </tbody>
+          </table>
+        
+      
+    </section>
+  </body>
+</html>
