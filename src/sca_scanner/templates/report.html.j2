@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <title>Rapport SCA</title>
+    <style>
+      body { font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif; margin: 2rem; }
+      h1, h2 { margin-bottom: 0.5rem; }
+      table { border-collapse: collapse; width: 100%; margin-bottom: 2rem; }
+      th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; font-size: 0.9rem; }
+      th { background-color: #f5f5f5; text-align: left; }
+      .severity-CRITICAL { color: #b30000; font-weight: bold; }
+      .severity-HIGH { color: #e67e22; font-weight: bold; }
+      .severity-MEDIUM { color: #f1c40f; }
+      .severity-LOW { color: #2ecc71; }
+    </style>
+  </head>
+  <body>
+    <h1>Rapport d'analyse SCA</h1>
+
+    <section>
+      <h2>Vue globale</h2>
+      <ul>
+        <li>Packages analysés  {{ report.package_reports|length }}</li>
+        <li>Vulnérabilités totales  {{ report.total_vulnerabilities }}</li>
+        <li>Score CVSS maximal  {{ report.max_cvss if report.max_cvss is not none else "N/A" }}</li>
+        <li>Niveau de risque maximal  {{ report.max_risk_level }}</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Détail par package</h2>
+
+      {% for pkg_report in package_reports %}
+        <h3>{{ pkg_report.package.name }}  {{ pkg_report.package.version }}</h3>
+        {% if pkg_report.vulnerabilities %}
+          <p>
+            Score CVSS max  {{ pkg_report.max_cvss }}  
+            Niveau de risque  
+            <span class="severity-{{ pkg_report.risk_level }}">{{ pkg_report.risk_level }}</span>
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>CVE</th>
+                <th>Score CVSS</th>
+                <th>Sévérité</th>
+                <th>Description</th>
+                <th>Références</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for v in pkg_report.vulnerabilities %}
+                <tr>
+                  <td>{{ v.cve_id }}</td>
+                  <td>{{ v.cvss_score if v.cvss_score is not none else "N/A" }}</td>
+                  <td class="severity-{{ v.severity }}">{{ v.severity }}</td>
+                  <td>{{ v.description }}</td>
+                  <td>
+                    {% for ref in v.references %}
+                      <div><a href="{{ ref }}">{{ ref }}</a></div>
+                    {% endfor %}
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% else %}
+          <p>Aucune vulnérabilité connue détectée pour ce package.</p>
+        {% endif %}
+      {% endfor %}
+    </section>
+  </body>
+</html>
