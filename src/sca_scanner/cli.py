@@ -15,7 +15,7 @@ from .report_html import generate_html_report
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Scanner SCA Python simple basé sur NVD (mock)."
+        description="Scanner SCA Python simple basé sur NVD (mock)!"
     )
     parser.add_argument(
         "-r",
